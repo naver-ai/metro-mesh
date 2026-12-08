@@ -24,7 +24,7 @@
   <a href="https://raw.githubusercontent.com/naver-ai/metro-mesh/main/assets/MetroMesh_Final_With_Results.mp4"><img src="assets/teaser.gif" alt="Animated preview of MetroMesh. Open the full results video." width="100%"></a>
 </div>
 
-MetroMesh generates a textured 3D mesh of a city from sparse aerial images. Tall buildings can hide entire stretches of a street from aerial cameras. MetroMesh uses the visible geometry to predict which parts of that hidden space are occupied, then generates a textured surface. It works on overlapping chunks of a fixed physical size and joins them into a city mesh at real-world scale.
+MetroMesh generates textured city meshes from sparse aerial views. It divides a city into overlapping chunks of a fixed metric size and predicts voxel occupancy for each chunk. Through Masked Voxel Completion, the model learns to recover masked voxel tokens from unmasked ones and fill in unobserved regions behind tall buildings. It then generates a textured mesh within the occupied voxels and assembles the chunks into a complete city mesh.
 
 With extremely sparse views, MetroMesh reduces Chamfer distance by 26–66% across three benchmarks, measured against the strongest baseline for each city. Explore the [mesh flythroughs](https://metro-mesh.github.io/#flythroughs) and [side-by-side comparisons](https://metro-mesh.github.io/#comparison).
 
@@ -34,7 +34,7 @@ With extremely sparse views, MetroMesh reduces Chamfer distance by 26–66% acro
 
 ## Code
 
-**Coming soon.**
+We're preparing the MetroMesh code for release. If you're interested in the project, give it a star and stay tuned!
 
 ## Related projects
 
