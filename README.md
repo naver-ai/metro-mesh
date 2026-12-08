@@ -2,7 +2,7 @@
 
 # MetroMesh
 
-### City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion
+### City Mesh Generation from Sparse Aerial Views<br>via Geometry-Anchored Masked Voxel Completion
 
 [![Project Page](https://img.shields.io/badge/Project-Page-0F9F8F)](https://metro-mesh.github.io/)
 [![Full Video](https://img.shields.io/badge/Full-Video-4B575E)](https://raw.githubusercontent.com/naver-ai/metro-mesh/main/assets/MetroMesh_Final_With_Results.mp4)
