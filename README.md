@@ -6,6 +6,7 @@
 
 [![Project Page](https://img.shields.io/badge/Project-Page-0F9F8F)](https://metro-mesh.github.io/)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.13005-b31b1b)](https://arxiv.org/abs/2612.13005)
+[![Paper PDF](https://img.shields.io/badge/Paper-PDF-4B575E)](https://arxiv.org/pdf/2612.13005)
 [![Full Video](https://img.shields.io/badge/Full-Video-4B575E)](https://raw.githubusercontent.com/naver-ai/metro-mesh/main/assets/MetroMesh_Final_With_Results.mp4)
 
 [Minkyung Kwon](https://mkxdxdxd.github.io/)<sup>1\*</sup>,
