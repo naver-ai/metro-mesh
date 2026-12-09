@@ -45,6 +45,10 @@ We're preparing the MetroMesh code for release. If you're interested in the proj
 - [Seoul World Model 2](https://seoul-world-model-2.github.io/) simulates Seoul from both street-level and aerial perspectives.
 - [Seoul Drive Model](https://seoul-drive-model.github.io/) combines traffic simulation and video generation for programmable driving scenarios in Seoul.
 
+## License
+
+The MetroMesh code will be released under the [Apache License 2.0](LICENSE).
+
 ## Acknowledgements
 
 We would like to sincerely thank everyone at NAVER AI Lab who contributed their time, expertise, and feedback throughout this work. We are grateful to Geonmo Gu and Junho Kim for setting up the infrastructure. We also thank Hye Kyung Byun and ByoungSuk Ji for their guidance on the use of map data and metadata. Their support and collaboration are greatly appreciated.
